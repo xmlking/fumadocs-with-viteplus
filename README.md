@@ -1,14 +1,10 @@
-# docs1
+# mymonorepo
 
-This is a Tanstack Start application generated with
-[Create Fumadocs](https://github.com/fuma-nama/fumadocs).
-
-Run development server:
+Fumadocs not integrative when run within a **vite+** monorepo
 
 ```bash
-npm run dev
-# or
-pnpm dev
-# or
-yarn dev
+cd apps/docs
+bun run dev
 ```
+
+ 
